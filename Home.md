@@ -53,6 +53,14 @@ B) An **optional association** with...
 * learning skill(s)
 * evaluation categories (KICA)
 
+These optional associations can be broadly categorized as 'descriptors' that are attached to a given update. 
+
+Multiple associations can be made between descriptors.
+
+For example, a minor curriculum expectation is associated with a major curriculum expectation. So an update tagged with a minor curriculum expectation provides evidence for generating a suggested grade for a major expectation.
+
+Another example: a minor curriculum expectation belongs to a course. So an update tagged with a minor expectation is automatically tagged with the course the minor expectation is associated with.
+
 ## Sprint Backlogs
 
 *"The sprint backlog is a list of tasks to be completed in a sprint."* Source: [Mountain Goat Software > Scrum Overview](https://www.mountaingoatsoftware.com/agile/Scrum/overview)
