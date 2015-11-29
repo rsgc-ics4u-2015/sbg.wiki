@@ -36,7 +36,7 @@ As a teacher, I firmly believe that this is true. Learning and products that dem
 * As a teacher, I can see a heat map of mastered curriculum objectives for any given student or group of student(s).
 * As a teacher, I can see how many times a given curriculum objective tag has been applied for a given student.
 * As a teacher, I can see a list of updates with curriculum objective tags (selected by students) that have yet to be reviewed and approved.
-* As a teacher, I can see a suggested grade for a student, organized by curriculum strand, based on the general notion that the more times a student has provided evidence of meeting minor expectations within that strand, then the higher their resulting grade should be.
+* As a teacher, I can see a suggested grade for a student, organized by curriculum strand or evaluation category, based on the general notion that the more times a student has provided evidence of meeting minor expectations within that strand, then the higher their resulting grade should be.
 * As a school leader, I can see a summarized report on the activity of any teacher or student on the system.
 * As a parent, I can see the timeline of updates authored by my child.
 
@@ -59,7 +59,9 @@ Multiple associations can be made between descriptors.
 
 For example, a minor curriculum expectation is associated with a major curriculum expectation. So an update tagged with a minor curriculum expectation provides evidence for generating a suggested grade for a major expectation.
 
-Another example: a minor curriculum expectation belongs to a course. So an update tagged with a minor expectation is automatically tagged with the course the minor expectation is associated with.
+Another example: a minor curriculum expectation belongs to a course. So an update tagged with a minor expectation is automatically tagged with the course that the minor expectation is associated with.
+
+Another example: minor curriculum expectations can be associated with an evaluation category (Knowledge, Inquiry, Communication, Application). So an expectation tagged with a minor expectation is automatically tagged with the evaluation category the minor expectation is associated with.
 
 ## Sprint Backlogs
 
