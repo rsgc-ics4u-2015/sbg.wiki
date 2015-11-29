@@ -21,10 +21,37 @@ As a teacher, I firmly believe that this is true. Learning and products that dem
 * As a student, I can write text-based updates about what I am doing, and have done, to learn a concept or create a product.
 * As a student, I can attach photos, video, or document files to accompany any given text-based update.
 * As a student, I can 'tag' an update with the curriculum objective(s) or learning skill(s) that I believe I have made progress on mastering.
-* As a student, I can edit an update that I have made, for up to 15 minutes after I have authored and submitted an update.
+* As a student, I can edit an update that I have made, for up to 15 minutes after I have authored and submitted an update, but cannot edit an update after a teacher has tagged or made any modifications to my update.
+* As a student, I can see a timeline in reverse chronological order that lists all updates I have made.
+* As a student, updates I author can be applied to zero or more course(s) at once.
+* As a student, if I tag with a curriculum objective from a course, an association between the update and that course is automatically established.
+* As a student, I can see a heat map of curriculum objectives that I have mastered for any given course.
+* As a student, I can build a portfolio of updates that demonstrate my "best" learning, or key "ah-hah!" moments.
 * As a teacher, I can write an update about a student's learning, using text, and attached photos, video, or document files.
 * As a teacher, any given update that I write can be applied to multiple students.
-* As a teacher, at any time, I can 'tag' an update for student(s) with the curriculum objective(s) or learning skill(s) that I believe they have made progress on mastering.
+* As a teacher, if I edit an update applied to multiple students, the edits also apply to multiple students.
+* As a teacher, at any time, I can 'tag' an existing update for student(s) with the curriculum objective(s) or learning skill(s) that I believe they have made progress on mastering.
+* As a teacher, for an update authored by a student, I can approve the curriculum objectives that the student suggested they have mastered, or, modify or remove the curriculum objective tags suggested by a student.
+* As a teacher, I can see a reverse chronological timeline of updates for any given student or students.
+* As a teacher, I can see a heat map of mastered curriculum objectives for any given student or group of student(s).
+* As a teacher, I can see how many times a given curriculum objective tag has been applied for a given student.
+* As a teacher, I can see a list of updates with curriculum objective tags (selected by students) that have yet to be reviewed and approved.
+* As a teacher, I can see a suggested grade for a student, organized by curriculum strand, based on the general notion that the more times a student has provided evidence of meeting minor expectations within that strand, then the higher their resulting grade should be.
+* As a school leader, I can see a summarized report on the activity of any teacher or student on the system.
+* As a parent, I can see the timeline of updates authored by my child.
+
+Note that in general, these user stories describe a system where an update about progress in learning has:
+
+A) A **required association** with...
+
+* a student
+
+B) An **optional association** with...
+
+* (a) course(s)
+* curriculum objective(s)
+* learning skill(s)
+* evaluation categories (KICA)
 
 ## Sprint Backlogs
 
